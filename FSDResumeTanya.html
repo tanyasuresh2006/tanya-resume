@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanya S — Resume</title>
+  <style>
+    :root{ --accent:#0b5cff; --muted:#6b7280; --bg:#f7f8fb; --card:#ffffff; }
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial; background:var(--bg); color:#0f172a; margin:24px;}
+    .container{max-width:900px;margin:0 auto;}
+    .resume{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(15,23,42,0.06)}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+    .name{font-size:28px;font-weight:700}
+    .subtitle{color:var(--muted);font-weight:600}
+    .section{margin-top:18px}
+    h2{font-size:14px;margin:0 0 10px 0;color:var(--accent);letter-spacing:0.6px}
+    p{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:13px}
+    ul{margin:6px 0 0 18px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:#eef4ff;padding:6px 10px;border-radius:999px;font-size:13px;color:#0b4ad1}
+    .meta{font-size:13px;color:var(--muted)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .project-title{font-weight:700;font-size:14px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:880px){.resume{grid-template-columns:1fr} .container{margin:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="resume">
+      <!-- Main column -->
+      <main class="card">
+        <header>
+          <div>
+            <div class="name">Tanya S</div>
+            <div class="subtitle">2nd Year B.Tech — Computer Science &amp; Engineering</div>
+            <div class="muted">Dayanand Sagar University • USN: ENG24CS0256</div>
+          </div>
+          <div style="text-align:right">
+            <div class="meta">Email: <span class="muted">tanya.email@example.com</span></div>
+            <div class="meta">Phone: <span class="muted">+91-XXXXXXXXXX</span></div>
+            <div class="meta">Location: Bangalore, India</div>
+          </div>
+        </header>
+
+        <section class="section">
+          <h2>Objective</h2>
+          <p>Motivated and detail-oriented 2nd year Computer Science student seeking internships and project opportunities to apply programming, problem-solving and teamwork skills. Eager to learn full-stack development, data structures &amp; algorithms, and software engineering best practices.</p>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <p><strong>Dayanand Sagar University</strong> — B.Tech, Computer Science &amp; Engineering</p>
+          <p class="muted">2nd Year (Expected graduation: 2027)</p>
+          <p>USN: ENG24CS0256</p>
+        </section>
+
+        <section class="section">
+          <h2>Technical Skills</h2>
+          <div class="skills">
+            <div class="skill">Java</div>
+            <div class="skill">C / C++</div>
+            <div class="skill">Python</div>
+            <div class="skill">HTML &amp; CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Data Structures</div>
+            <div class="skill">Algorithms</div>
+            <div class="skill">Git &amp; GitHub</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Projects</h2>
+          <div>
+            <div class="project-title">1. Student Grades Manager (Java)</div>
+            <div class="muted">Simple console application to add, update, and display student grades using file I/O and collections.</div>
+          </div>
+          <div style="margin-top:10px">
+            <div class="project-title">2. Personal Portfolio (HTML/CSS/JS)</div>
+            <div class="muted">Responsive single-page website showcasing projects, skills and contact information.</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Relevant Coursework</h2>
+          <p class="muted">Programming I &amp; II, Data Structures, Discrete Mathematics, Digital Logic, Computer Organization</p>
+        </section>
+
+        <section class="section">
+          <h2>Achievements &amp; Activities</h2>
+          <ul>
+            <li>Active member of the Computer Science Student Club at university.</li>
+            <li>Participated in coding hackathons and inter-college programming contests.</li>
+            <li>Completed online courses in Java and Data Structures.</li>
+          </ul>
+        </section>
+
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="card">
+        <section>
+          <h2>Profile</h2>
+          <p class="muted">A curious learner who enjoys building small applications, solving problems and collaborating with peers to turn ideas into working software.</p>
+        </section>
+
+        <section class="section">
+          <h2>Tools</h2>
+          <p class="muted">VS Code, IntelliJ IDEA, CodeChef, GeeksforGeeks, GitHub, Eclipse</p>
+        </section>
+
+        <section class="section">
+          <h2>Languages</h2>
+          <p class="muted">English (Fluent), Hindi (Native)</p>
+        </section>
+
+        <section class="section">
+          <h2>Extracurriculars</h2>
+          <ul>
+            <li>Volunteer — College events and tech fests</li>
+            <li>Member — Coding club and study groups</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Availability</h2>
+          <p class="muted">Open to internships, part-time roles and collaborative projects.</p>
+        </section>
+
+        <section class="section">
+          <h2>References</h2>
+          <p class="muted">Available on request</p>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer>
+      <small>Resume generated for Tanya S — edit the contact details, projects and skills to tailor this resume for specific opportunities.</small>
+    </footer>
+  </div>
+</body>
+</html>
